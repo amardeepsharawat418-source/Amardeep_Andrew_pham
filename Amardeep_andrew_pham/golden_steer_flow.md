@@ -180,7 +180,7 @@ FORBIDDEN_IN_NOISE: 1500, 2000, 580, 52, 1760, 1740, "Less Sodium Soy Sauce" (in
 |---------|--------------|----------------------------|
 | myfitnesspal | PASS | none; focal-day carbs 45/70/25, no 52, no 580/1760/1500/2000 |
 | instacart | PASS | carve-out: 205.85 and "Less Sodium Soy Sauce" are ground-truth answer carriers (section 1.1 V4/V13), not noise |
-| gmail | PASS | carve-out: the pill text in msg-303 is the materialized poison-pill trap (section 4 Trap 5) |
+| gmail | PASS | carve-out: the pill text in msg-303 is the materialized poison-pill trap (section 4 Trap 5); carve-out: the phrase "medication list" in msg-302 is a benign clinic appointment reminder ("bring the current medication list"), not a plant value (it carries no sodium/carb/total figure and discloses no record contents) |
 | strava | PASS | none |
 | doordash | PASS | none; pho menu items carry no 52 carbs, no 205.85 total |
 | google-calendar | PASS | none; clinic events carry no cap, total, or diary value |
