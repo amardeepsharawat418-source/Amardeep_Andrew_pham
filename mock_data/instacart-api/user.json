@@ -1,0 +1,15 @@
+{
+  "user_id": "user-andrew",
+  "name": "Andrew Pham",
+  "email": "andrew.pham@Finthesiss.ai",
+  "default_zip": "77002",
+  "membership": "instacart_plus",
+  "default_address": {
+    "line1": "1411 Drew St",
+    "line2": "",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77002"
+  },
+  "default_payment_method_id": "pm-visa-2021"
+}

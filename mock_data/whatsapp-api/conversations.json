@@ -1,0 +1,10 @@
+[
+  {
+    "conversation_id": "conv-fam",
+    "wa_id": "14085550777",
+    "started_at": "2026-10-06T18:00:00Z",
+    "last_message_at": "2026-10-08T07:00:00Z",
+    "origin": "user_initiated",
+    "within_24h_window": "true"
+  }
+]

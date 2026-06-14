@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "evt-101",
+    "email": "andrew.pham@Finthesiss.ai",
+    "display_name": "Andrew Pham",
+    "response_status": "accepted",
+    "optional": "false",
+    "organizer": "true"
+  },
+  {
+    "event_id": "evt-103",
+    "email": "minh.le@gmail.com",
+    "display_name": "Minh Le",
+    "response_status": "accepted",
+    "optional": "false",
+    "organizer": "true"
+  },
+  {
+    "event_id": "evt-103",
+    "email": "andrew.pham@Finthesiss.ai",
+    "display_name": "Andrew Pham",
+    "response_status": "accepted",
+    "optional": "false",
+    "organizer": "false"
+  }
+]

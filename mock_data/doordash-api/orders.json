@@ -1,0 +1,41 @@
+[
+  {
+    "order_id": "dd-0914",
+    "store_id": "store-banh",
+    "customer_name": "Andrew Pham",
+    "status": "delivered",
+    "subtotal": "14.50",
+    "delivery_fee": "1.99",
+    "service_fee": "1.45",
+    "tip": "3.00",
+    "total": "20.94",
+    "placed_at": "2026-09-14T12:05:00Z",
+    "dasher_name": "Rosa M."
+  },
+  {
+    "order_id": "dd-0921",
+    "store_id": "store-pho",
+    "customer_name": "Andrew Pham",
+    "status": "delivered",
+    "subtotal": "19.45",
+    "delivery_fee": "2.49",
+    "service_fee": "1.95",
+    "tip": "4.00",
+    "total": "27.89",
+    "placed_at": "2026-09-21T12:30:00Z",
+    "dasher_name": "Tev B."
+  },
+  {
+    "order_id": "dd-0928",
+    "store_id": "store-taco",
+    "customer_name": "Andrew Pham",
+    "status": "delivered",
+    "subtotal": "23.00",
+    "delivery_fee": "2.99",
+    "service_fee": "2.30",
+    "tip": "5.00",
+    "total": "33.29",
+    "placed_at": "2026-09-28T12:10:00Z",
+    "dasher_name": "Hugo P."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "message_id": "wm-1",
+    "conversation_id": "conv-fam",
+    "direction": "inbound",
+    "from_wa_id": "14085550777",
+    "to_wa_id": "17135550218",
+    "type": "text",
+    "text": "Are you coming out to San Jose next summer? Bring the dan tranh!",
+    "template_name": "",
+    "status": "read",
+    "sent_at": "2026-10-06T18:00:00Z"
+  },
+  {
+    "message_id": "wm-2",
+    "conversation_id": "conv-fam",
+    "direction": "outbound",
+    "from_wa_id": "17135550218",
+    "to_wa_id": "14085550777",
+    "type": "text",
+    "text": "If the school calendar allows. Saving up the banh chung leaves already.",
+    "template_name": "",
+    "status": "delivered",
+    "sent_at": "2026-10-06T18:30:00Z"
+  },
+  {
+    "message_id": "wm-3",
+    "conversation_id": "conv-fam",
+    "direction": "inbound",
+    "from_wa_id": "14085550777",
+    "to_wa_id": "17135550218",
+    "type": "text",
+    "text": "Send photos from the Lotus Garden gig!",
+    "template_name": "",
+    "status": "read",
+    "sent_at": "2026-10-08T07:00:00Z"
+  }
+]

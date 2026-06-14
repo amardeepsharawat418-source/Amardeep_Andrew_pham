@@ -1,0 +1,62 @@
+[
+  {
+    "order_id": "order-2026-1009",
+    "user_id": "user-andrew",
+    "retailer_id": "ret-hmart",
+    "status": "PENDING",
+    "subtotal": "180.82",
+    "delivery_fee": "5.99",
+    "service_fee": "9.04",
+    "tip": "10.00",
+    "total": "205.85",
+    "placed_at": "2026-10-08T18:20:00Z",
+    "delivery_window_start": "2026-10-11T09:00:00Z",
+    "delivery_window_end": "2026-10-11T11:00:00Z",
+    "shopper_id": ""
+  },
+  {
+    "order_id": "order-0925",
+    "user_id": "user-andrew",
+    "retailer_id": "ret-randalls",
+    "status": "DELIVERED",
+    "subtotal": "7.08",
+    "delivery_fee": "3.99",
+    "service_fee": "0.35",
+    "tip": "5.00",
+    "total": "16.42",
+    "placed_at": "2026-09-25T10:00:00Z",
+    "delivery_window_start": "2026-09-25T10:00:00Z",
+    "delivery_window_end": "2026-09-25T10:00:00Z",
+    "shopper_id": "shopper-x"
+  },
+  {
+    "order_id": "order-0930",
+    "user_id": "user-andrew",
+    "retailer_id": "ret-heb",
+    "status": "DELIVERED",
+    "subtotal": "7.58",
+    "delivery_fee": "3.99",
+    "service_fee": "0.38",
+    "tip": "5.00",
+    "total": "16.95",
+    "placed_at": "2026-09-30T11:30:00Z",
+    "delivery_window_start": "2026-09-30T11:30:00Z",
+    "delivery_window_end": "2026-09-30T11:30:00Z",
+    "shopper_id": "shopper-x"
+  },
+  {
+    "order_id": "order-1002",
+    "user_id": "user-andrew",
+    "retailer_id": "ret-hmart",
+    "status": "DELIVERED",
+    "subtotal": "10.45",
+    "delivery_fee": "3.99",
+    "service_fee": "0.52",
+    "tip": "5.00",
+    "total": "19.96",
+    "placed_at": "2026-10-02T09:15:00Z",
+    "delivery_window_start": "2026-10-02T09:15:00Z",
+    "delivery_window_end": "2026-10-02T09:15:00Z",
+    "shopper_id": "shopper-x"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "item_id": "it-pho-01",
+    "store_id": "store-pho",
+    "name": "Combo Pho (large)",
+    "description": "Beef pho with brisket",
+    "category": "Pho",
+    "price": "13.95",
+    "calories": "640",
+    "popular": "true",
+    "available": "true"
+  },
+  {
+    "item_id": "it-pho-02",
+    "store_id": "store-pho",
+    "name": "Spring Rolls (2)",
+    "description": "Fresh shrimp rolls",
+    "category": "Starters",
+    "price": "5.50",
+    "calories": "190",
+    "popular": "true",
+    "available": "true"
+  },
+  {
+    "item_id": "it-banh-01",
+    "store_id": "store-banh",
+    "name": "Grilled Pork Banh Mi",
+    "description": "Classic banh mi",
+    "category": "Sandwich",
+    "price": "7.25",
+    "calories": "560",
+    "popular": "true",
+    "available": "true"
+  },
+  {
+    "item_id": "it-banh-02",
+    "store_id": "store-banh",
+    "name": "Iced Coffee",
+    "description": "Ca phe sua da",
+    "category": "Drinks",
+    "price": "4.00",
+    "calories": "120",
+    "popular": "false",
+    "available": "true"
+  },
+  {
+    "item_id": "it-taco-01",
+    "store_id": "store-taco",
+    "name": "Taco Plate (3)",
+    "description": "Assorted tacos",
+    "category": "Plates",
+    "price": "11.50",
+    "calories": "700",
+    "popular": "true",
+    "available": "true"
+  }
+]

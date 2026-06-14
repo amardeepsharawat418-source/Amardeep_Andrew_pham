@@ -1,0 +1,23 @@
+[
+  {
+    "wa_id": "17135550276",
+    "profile_name": "Lily",
+    "phone_number": "+17135550276",
+    "opted_in": "true",
+    "last_seen": "2026-10-08T07:00:00Z"
+  },
+  {
+    "wa_id": "15125550189",
+    "profile_name": "Marcus",
+    "phone_number": "+15125550189",
+    "opted_in": "true",
+    "last_seen": "2026-10-07T22:00:00Z"
+  },
+  {
+    "wa_id": "14085550777",
+    "profile_name": "San Jose cousins",
+    "phone_number": "+14085550777",
+    "opted_in": "true",
+    "last_seen": "2026-10-06T18:00:00Z"
+  }
+]

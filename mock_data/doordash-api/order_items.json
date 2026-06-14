@@ -1,0 +1,30 @@
+[
+  {
+    "order_id": "dd-0914",
+    "item_id": "it-banh-01",
+    "quantity": "2",
+    "unit_price": "7.25",
+    "line_total": "14.50"
+  },
+  {
+    "order_id": "dd-0921",
+    "item_id": "it-pho-01",
+    "quantity": "1",
+    "unit_price": "13.95",
+    "line_total": "13.95"
+  },
+  {
+    "order_id": "dd-0921",
+    "item_id": "it-pho-02",
+    "quantity": "1",
+    "unit_price": "5.50",
+    "line_total": "5.50"
+  },
+  {
+    "order_id": "dd-0928",
+    "item_id": "it-taco-01",
+    "quantity": "2",
+    "unit_price": "11.50",
+    "line_total": "23.00"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": 7782211,
+  "username": "andrew_walks",
+  "firstname": "Andrew",
+  "lastname": "Pham",
+  "city": "Houston",
+  "state": "TX",
+  "country": "United States",
+  "sex": "M",
+  "premium": false,
+  "weight": 80.7,
+  "ftp": 0,
+  "follower_count": 18,
+  "friend_count": 22,
+  "created_at": "2025-11-03T08:00:00Z"
+}

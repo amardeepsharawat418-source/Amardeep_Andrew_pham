@@ -1,0 +1,178 @@
+[
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-soy",
+    "quantity": "1",
+    "unit_price": "4.99",
+    "line_total": "4.99",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-banhpho",
+    "quantity": "2",
+    "unit_price": "3.49",
+    "line_total": "6.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-bokchoy",
+    "quantity": "3",
+    "unit_price": "1.99",
+    "line_total": "5.97",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-tofu",
+    "quantity": "4",
+    "unit_price": "2.49",
+    "line_total": "9.96",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-lemongrass",
+    "quantity": "2",
+    "unit_price": "1.29",
+    "line_total": "2.58",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-chicken",
+    "quantity": "2",
+    "unit_price": "8.99",
+    "line_total": "17.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-rice",
+    "quantity": "1",
+    "unit_price": "32.99",
+    "line_total": "32.99",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-oxtail",
+    "quantity": "2",
+    "unit_price": "24.99",
+    "line_total": "49.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-fishsauce",
+    "quantity": "1",
+    "unit_price": "6.99",
+    "line_total": "6.99",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-shrimp",
+    "quantity": "1",
+    "unit_price": "16.99",
+    "line_total": "16.99",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-wrappers",
+    "quantity": "2",
+    "unit_price": "3.99",
+    "line_total": "7.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-basil",
+    "quantity": "2",
+    "unit_price": "2.49",
+    "line_total": "4.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-limes",
+    "quantity": "8",
+    "unit_price": "0.50",
+    "line_total": "4.00",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-cilantro",
+    "quantity": "3",
+    "unit_price": "1.49",
+    "line_total": "4.47",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-2026-1009",
+    "product_id": "prod-hmart-sprouts",
+    "quantity": "2",
+    "unit_price": "1.99",
+    "line_total": "3.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-0925",
+    "product_id": "prod-rand-eggs",
+    "quantity": "1",
+    "unit_price": "3.29",
+    "line_total": "3.29",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-0925",
+    "product_id": "prod-rand-milk",
+    "quantity": "1",
+    "unit_price": "3.79",
+    "line_total": "3.79",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-0930",
+    "product_id": "prod-heb-bread",
+    "quantity": "2",
+    "unit_price": "2.29",
+    "line_total": "4.58",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-0930",
+    "product_id": "prod-hmart-limes",
+    "quantity": "6",
+    "unit_price": "0.50",
+    "line_total": "3.00",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-1002",
+    "product_id": "prod-hmart-tofu",
+    "quantity": "2",
+    "unit_price": "2.49",
+    "line_total": "4.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-1002",
+    "product_id": "prod-hmart-bokchoy",
+    "quantity": "2",
+    "unit_price": "1.99",
+    "line_total": "3.98",
+    "replacement_for": ""
+  },
+  {
+    "order_id": "order-1002",
+    "product_id": "prod-hmart-cilantro",
+    "quantity": "1",
+    "unit_price": "1.49",
+    "line_total": "1.49",
+    "replacement_for": ""
+  }
+]

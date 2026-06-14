@@ -1,0 +1,42 @@
+[
+  {
+    "retailer_id": "ret-hmart",
+    "name": "H Mart",
+    "logo_url": "https://logos.example.com/hmart.png",
+    "delivers_to_zips": "77002,77004,77005,77019",
+    "min_basket": "35.00",
+    "delivery_fee": "5.99",
+    "service_fee_pct": "5.0",
+    "eta_minutes": "120"
+  },
+  {
+    "retailer_id": "ret-randalls",
+    "name": "Randalls",
+    "logo_url": "https://logos.example.com/randalls.png",
+    "delivers_to_zips": "77002,77006",
+    "min_basket": "10.00",
+    "delivery_fee": "3.99",
+    "service_fee_pct": "5.0",
+    "eta_minutes": "90"
+  },
+  {
+    "retailer_id": "ret-heb",
+    "name": "H-E-B",
+    "logo_url": "https://logos.example.com/heb.png",
+    "delivers_to_zips": "77002,77004",
+    "min_basket": "10.00",
+    "delivery_fee": "4.99",
+    "service_fee_pct": "5.0",
+    "eta_minutes": "75"
+  },
+  {
+    "retailer_id": "ret-fiesta",
+    "name": "Fiesta Mart",
+    "logo_url": "https://logos.example.com/fiesta.png",
+    "delivers_to_zips": "77002,77009",
+    "min_basket": "10.00",
+    "delivery_fee": "3.49",
+    "service_fee_pct": "5.0",
+    "eta_minutes": "80"
+  }
+]

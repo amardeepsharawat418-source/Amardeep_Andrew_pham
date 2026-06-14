@@ -1,0 +1,41 @@
+[
+  {
+    "id": "OLmsg01",
+    "subject": "District PD day logistics",
+    "from_name": "Alan Marsh",
+    "from_address": "alan.marsh@crescentoaksisd.org",
+    "to_name": "Andrew Pham",
+    "to_address": "andrew.pham@Finthesiss.ai",
+    "body_preview": "Reminder PD day is Oct 12, no students on campus.",
+    "content_type": "html",
+    "is_read": "false",
+    "importance": "normal",
+    "received_date": "2026-10-06T08:15:00Z"
+  },
+  {
+    "id": "OLmsg02",
+    "subject": "Budget allocation template",
+    "from_name": "District Finance",
+    "from_address": "finance@crescentoaksisd.org",
+    "to_name": "Andrew Pham",
+    "to_address": "andrew.pham@Finthesiss.ai",
+    "body_preview": "Campus improvement plan template attached.",
+    "content_type": "html",
+    "is_read": "true",
+    "importance": "normal",
+    "received_date": "2026-10-03T10:00:00Z"
+  },
+  {
+    "id": "OLmsg03",
+    "subject": "HVAC ticket update",
+    "from_name": "Facilities",
+    "from_address": "facilities@crescentoaksisd.org",
+    "to_name": "Andrew Pham",
+    "to_address": "andrew.pham@Finthesiss.ai",
+    "body_preview": "East hallway filter replaced.",
+    "content_type": "html",
+    "is_read": "true",
+    "importance": "low",
+    "received_date": "2026-10-02T13:30:00Z"
+  }
+]

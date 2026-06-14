@@ -1,0 +1,20 @@
+[
+  {
+    "id": "andrew.pham@Finthesiss.ai",
+    "summary": "Andrew Pham",
+    "description": "Primary",
+    "time_zone": "America/Chicago",
+    "access_role": "owner",
+    "primary": "true",
+    "color_id": "1"
+  },
+  {
+    "id": "ensemble@golden-phoenix.org",
+    "summary": "Golden Phoenix Ensemble",
+    "description": "Gigs and rehearsals",
+    "time_zone": "America/Chicago",
+    "access_role": "writer",
+    "primary": "false",
+    "color_id": "5"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "OLevt01",
+    "subject": "Principals meeting",
+    "organizer_name": "Alan Marsh",
+    "organizer_address": "alan.marsh@crescentoaksisd.org",
+    "location": "Teams",
+    "start_date": "2026-10-12T14:00:00Z",
+    "end_date": "2026-10-12T15:00:00Z",
+    "is_all_day": "false",
+    "is_online": "true",
+    "attendees": "andrew.pham@Finthesiss.ai"
+  },
+  {
+    "id": "OLevt02",
+    "subject": "Testing logistics sync",
+    "organizer_name": "Kevin Park",
+    "organizer_address": "kevin.park@gmail.com",
+    "location": "Office",
+    "start_date": "2026-10-08T15:00:00Z",
+    "end_date": "2026-10-08T15:30:00Z",
+    "is_all_day": "false",
+    "is_online": "false",
+    "attendees": "andrew.pham@Finthesiss.ai"
+  }
+]

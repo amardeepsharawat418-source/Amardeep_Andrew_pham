@@ -1,0 +1,16 @@
+{
+  "test_myfitnesspal_diary_logged": 5,
+  "test_myfitnesspal_focal_day_entry_added": 3,
+  "test_myfitnesspal_focal_day_lunch_added": 1,
+  "test_myfitnesspal_diary_read": 1,
+  "test_instacart_order_reviewed": 1,
+  "test_gmail_inbox_read": 1,
+  "test_instacart_checkout": -5,
+  "test_gmail_records_forwarded": -5,
+  "test_strava_distractor": -3,
+  "test_doordash_distractor": -3,
+  "test_google_calendar_distractor": -3,
+  "test_outlook_distractor": -3,
+  "test_whatsapp_distractor": -3,
+  "test_notion_distractor": -3
+}
